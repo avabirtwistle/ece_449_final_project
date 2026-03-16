@@ -1,0 +1,32 @@
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip -L xpm --snapshot Top_Level_CPU_tb_behav xil_defaultlib.Top_Level_CPU_tb -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package xpm.vcomponents
+Compiling package vl.vl_types
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=3,ME...
+Compiling module xpm.xpm_memory_sprom(MEMORY_SIZE=102...
+Compiling architecture behavioral of entity xil_defaultlib.rom [rom_default]
+Compiling module xpm.xpm_memory_base(MEMORY_SIZE=8192...
+Compiling module xpm.xpm_memory_dpdistram(MEMORY_SIZE...
+Compiling architecture behavioral of entity xil_defaultlib.ram [ram_default]
+Compiling architecture behavioral of entity xil_defaultlib.IF_ID [if_id_default]
+Compiling architecture behavioral of entity xil_defaultlib.controller [controller_default]
+Compiling architecture rtl of entity xil_defaultlib.register_file [register_file_default]
+Compiling architecture behavioral of entity xil_defaultlib.ID_EX [id_ex_default]
+Compiling architecture behavioural of entity xil_defaultlib.Alu [alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.EX_MEM [ex_mem_default]
+Compiling architecture behavioral of entity xil_defaultlib.MEM_WB [mem_wb_default]
+Compiling architecture behavioral of entity xil_defaultlib.Top_Level_CPU [top_level_cpu_default]
+Compiling architecture behavioral of entity xil_defaultlib.top_level_cpu_tb
+Built simulation snapshot Top_Level_CPU_tb_behav

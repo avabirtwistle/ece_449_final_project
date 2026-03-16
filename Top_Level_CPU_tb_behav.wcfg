@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="Top_Level_CPU_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="Top_Level_CPU_tb" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="278.401 ns"></ZoomEndTime>
+      <Cursor1Time time="2.600 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="152"></NameColumnWidth>
+      <ValueColumnWidth column_width="101"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="21" />
+   <wvobject fp_name="/Top_Level_CPU_tb/in_port" type="array">
+      <obj_property name="ElementShortName">in_port[15:0]</obj_property>
+      <obj_property name="ObjectShortName">in_port[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/out_port" type="array">
+      <obj_property name="ElementShortName">out_port[15:0]</obj_property>
+      <obj_property name="ObjectShortName">out_port[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/if_id_instr_OUT" type="array">
+      <obj_property name="ElementShortName">if_id_instr_OUT[15:0]</obj_property>
+      <obj_property name="ObjectShortName">if_id_instr_OUT[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/mode_ALU" type="array">
+      <obj_property name="ElementShortName">mode_ALU[2:0]</obj_property>
+      <obj_property name="ObjectShortName">mode_ALU[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/pc_out" type="array">
+      <obj_property name="ElementShortName">pc_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/pc_plus2" type="array">
+      <obj_property name="ElementShortName">pc_plus2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_plus2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/rom_data_out" type="array">
+      <obj_property name="ElementShortName">rom_data_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">rom_data_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/instr_fetch" type="array">
+      <obj_property name="ElementShortName">instr_fetch[15:0]</obj_property>
+      <obj_property name="ObjectShortName">instr_fetch[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/if_id_instr_OUT" type="array">
+      <obj_property name="ElementShortName">if_id_instr_OUT[15:0]</obj_property>
+      <obj_property name="ObjectShortName">if_id_instr_OUT[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/rom_ena" type="logic">
+      <obj_property name="ElementShortName">rom_ena</obj_property>
+      <obj_property name="ObjectShortName">rom_ena</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/rom_addra" type="array">
+      <obj_property name="ElementShortName">rom_addra[5:0]</obj_property>
+      <obj_property name="ObjectShortName">rom_addra[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/memwb_dest" type="array">
+      <obj_property name="ElementShortName">memwb_dest[2:0]</obj_property>
+      <obj_property name="ObjectShortName">memwb_dest[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/w_addr_rf" type="array">
+      <obj_property name="ElementShortName">w_addr_rf[2:0]</obj_property>
+      <obj_property name="ObjectShortName">w_addr_rf[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/w_data_rf" type="array">
+      <obj_property name="ElementShortName">w_data_rf[15:0]</obj_property>
+      <obj_property name="ObjectShortName">w_data_rf[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/alu_op2" type="array">
+      <obj_property name="ElementShortName">alu_op2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/alu_result" type="array">
+      <obj_property name="ElementShortName">alu_result[15:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_result[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/exmem_alu_result" type="array">
+      <obj_property name="ElementShortName">exmem_alu_result[15:0]</obj_property>
+      <obj_property name="ObjectShortName">exmem_alu_result[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/memwb_alu_result" type="array">
+      <obj_property name="ElementShortName">memwb_alu_result[15:0]</obj_property>
+      <obj_property name="ObjectShortName">memwb_alu_result[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/u_register_file/array_reg[1]" type="array">
+      <obj_property name="ElementShortName">[1][15:0]</obj_property>
+      <obj_property name="ObjectShortName">[1][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/u_register_file/array_reg[2]" type="array">
+      <obj_property name="ElementShortName">[2][15:0]</obj_property>
+      <obj_property name="ObjectShortName">[2][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Top_Level_CPU_tb/uut/u_register_file/array_reg[3]" type="array">
+      <obj_property name="ElementShortName">[3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">[3][15:0]</obj_property>
+   </wvobject>
+</wave_config>

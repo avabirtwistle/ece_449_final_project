@@ -1,0 +1,20 @@
+Assuming the testbench feeds the suggested inputs 0x0003 and 0x0005 into the in_port at the correct clock cycles, the execution should trace as follows:
+1.IN r1: Register r1 gets 0x0003.
+
+2. IN r2: Register r2 gets 0x0005.
+
+3. (NOPs execute to allow data to traverse the pipeline without hazards)
+
+4. ADD r3, r2, r1: ALU calculates 0x0005 + 0x0003. Register r3 gets 0x0008.
+
+5. (NOPs execute)
+
+6. SHL r3, 2: ALU shifts 0x0008 left by 2 bits ($8 \times 2^2$). Register r3 gets 0x0020 (32 in decimal).
+
+7. (NOPs execute)
+
+8. MUL r2, r1, r3: ALU multiplies 0x0003 * 0x0020. Register r2 gets 0x0060 (96 in decimal).
+
+9. (NOPs execute)
+
+10. OUT r2: The value 0x0060 is written to the memory-mapped out_port.
